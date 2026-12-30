@@ -1,0 +1,52 @@
+{
+	"name": "define-xml-parser",
+	"version": "1.0.0",
+	"description": "Parse and serialize CDISC Define-XML 2.0/2.1 documents with full VLM and ARM support",
+	"keywords": [
+		"cdisc",
+		"define-xml",
+		"sdtm",
+		"adam",
+		"clinical-trials",
+		"clinical-data",
+		"vlm",
+		"value-level-metadata",
+		"arm",
+		"analysis-results-metadata",
+		"parser",
+		"serializer"
+	],
+	"author": "S.Densham",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/SDen99/define-xml-parser.git"
+	},
+	"bugs": {
+		"url": "https://github.com/SDen99/define-xml-parser/issues"
+	},
+	"homepage": "https://github.com/SDen99/define-xml-parser#readme",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"sideEffects": false,
+	"scripts": {
+		"build": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"dependencies": {
+		"cdisc-types": "^1.0.0"
+	},
+	"devDependencies": {
+		"typescript": "^5.8.3"
+	},
+	"files": [
+		"dist"
+	]
+}
